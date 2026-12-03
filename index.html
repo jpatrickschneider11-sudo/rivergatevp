@@ -406,6 +406,18 @@
       font-size: 1.1rem;
       font-weight: 600;
       flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .team-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .team-card.wide {
+      grid-column: 1 / -1;
     }
 
     .team-name {
@@ -702,7 +714,7 @@
   <section id="team">
     <div class="container">
       <div class="section-label">Team</div>
-      <h2 class="section-title">Managing <strong>Partners</strong></h2>
+      <h2 class="section-title">Our <strong>Partners</strong></h2>
       <div class="divider"></div>
       <p class="section-subtitle">Operators and investors with decades of experience building and scaling technology businesses.</p>
 
@@ -746,6 +758,37 @@
             <span>Gooten (CEO)</span>
             <span>Deloitte</span>
             <span>Deutsche Bank</span>
+          </div>
+        </div>
+
+        <div class="team-card wide fade-in">
+          <div class="team-header">
+            <div class="team-avatar"><img src="images/jeff-parkinson.jpg" alt="Jeff Parkinson" width="56" height="56" loading="lazy"></div>
+            <div>
+              <div class="team-name">Jeff Parkinson</div>
+              <div class="team-role">General Partner</div>
+            </div>
+          </div>
+          <p class="team-bio">
+            Over his 20-year career, Jeff has invested across a broad range of asset classes, held operating roles in fast-growing startups, and been an owner/operator of his own small business. This holistic experience provides a unique lens for evaluating investment opportunities and enables him to be an ally to the management teams that Rivergate supports.
+          </p>
+          <p class="team-bio" style="margin-top: 0.75rem;">
+            Jeff was the founder and GP at <strong>KEC Ventures</strong>, an early-stage venture capital firm based in NYC. KEC was founded in 2012 as one of the first funds in NYC dedicated to leading Seed rounds. In that capacity he partnered with more than 30 startups, including <strong>Reonomy</strong> (acq. by Altus) and <strong>FanDuel</strong> (acq. by Flutter Entertainment). While he managed every aspect of the fund&mdash;from investing to operations and investor relations&mdash;his primary focus was supporting the management teams in the KEC portfolio, often as a trusted advisor or member of the Board of Directors.
+          </p>
+          <p class="team-bio" style="margin-top: 0.75rem;">
+            As an operator, Jeff led finance and strategy for the fast-growing, venture-backed startup <strong>Anagram</strong>. He also owned and operated two retail locations for a family-entertainment company. He characterizes himself as having a relentless focus on driving operational efficiencies and leans on that playbook when evaluating and supporting investments.
+          </p>
+          <p class="team-bio" style="margin-top: 0.75rem;">
+            Jeff's career started in the capital markets groups at <strong>Citigroup</strong> and <strong>ABN Amro</strong>. He left ABN Amro to become an Associate at Chicago-area PE firm <strong>Z Capital Partners</strong>, before receiving his MBA from the <strong>Darden School of Business</strong> at the University of Virginia. He also led investments for a Single Family Office and was a Venture Partner at a private debt fund.
+          </p>
+          <p class="team-bio" style="margin-top: 0.75rem;">
+            Outside of work, Jeff is far too invested in the world of sports. He firmly believes in the life lessons learned through participating in athletics. When he's not watching or playing sports himself, he can usually be found coaching or supporting his three children on a field somewhere in the greater Denver area.
+          </p>
+          <div class="team-highlights">
+            <span>KEC Ventures (Founder &amp; GP)</span>
+            <span>Z Capital Partners</span>
+            <span>Citigroup</span>
+            <span>Darden MBA</span>
           </div>
         </div>
       </div>
